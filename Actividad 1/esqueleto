@@ -1,0 +1,46 @@
+# ======================================
+# Planificador de Viajes Exprés
+# ======================================
+# Constante: minutos de cada pausa
+PAUSA_MINUTOS = 15
+# 1. Captura de datos del usuario
+# --------------------------------
+# Solicitar nombre del usuario
+# Solicitar ciudad de origen
+
+# 2. Captura de datos del viaje
+# --------------------------------
+# Distancia total en kilómetros (float)
+# Velocidad promedio en km/h (float)
+# Precio por litro de gasolina (float)
+# Rendimiento del vehículo en km/l (float)
+# Cantidad de dinero disponible (float)
+# 3. Cálculos principales
+# --------------------------------
+# Tiempo estimado en horas (distancia / velocidad)
+# Calcular horas y minutos por separado (pista: usar división entera y módulo)
+# Litros de gasolina requeridos
+# Costo total del combustible
+# Tiempo total con pausas (2 pausas de 15 min cada una)
+# Verificar si el dinero disponible es suficiente (relacional)
+# 4. Mostrar resultados
+# --------------------------------
+# Usar saltos de línea (\n) y tabulaciones (\t) para formatear
+# Mostrar:
+# - Tiempo estimado sin pausas (h y min)
+# - Tiempo estimado con pausas
+# - Litros requeridos
+# - Costo de gasolina
+# - Presupuesto suficiente (Sí/No)
+# ======================================
+# Ejemplo de formato de salida sugerido:
+# ======================================
+# Planificador de Viajes de: [Nombre]
+# Origen: [Ciudad origen]
+# Destino: [Ciudad destino]
+# Tiempo estimado (sin pausas): Xh Ymin
+# Tiempo estimado (con pausas): Xh Ymin
+# Litros de gasolina requeridos: XX.X L
+# Costo de gasolina: $XXXX.XX
+# Presupuesto suficiente: Sí/No
+# ======================================
